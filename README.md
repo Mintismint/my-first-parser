@@ -10,4 +10,4 @@
 2. Введи в терминале: pip install requests beautifulsoup4
 3. Запусти скрипт.
 
-**Нужна кастомизация?** Пиши в Telegram: @твой_телеграм
+**Нужна кастомизация?** Пиши в Telegram: @TotGeOreal
